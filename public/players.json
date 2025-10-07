@@ -1,0 +1,122 @@
+[
+  {
+    "player_image": "https://i.ibb.co.com/KcL06QF8/download.webp",
+    "player_name": "Shakib Al Hasan",
+    "player_country": "Bangladesh",
+    "playing_role": "All_Rounder",
+    "player_rating": 9.6,
+    "player_batting_style": "Left_hand_Bat",
+    "bowling_style": "Slow_Left_Arm_Orthodox",
+    "price": 150000
+  },
+  {
+    "player_image": "https://i.ibb.co.com/KcL06QF8/download.webp",
+    "player_name": "Mushfiqur Rahim",
+    "player_country": "Bangladesh",
+    "playing_role": "Wicketkeeper_Batter",
+    "player_rating": 8.9,
+    "player_batting_style": "Right_hand_Bat",
+    "bowling_style": "None",
+    "price": 120000
+  },
+  {
+    "player_image": "https://i.ibb.co.com/KcL06QF8/download.webp",
+    "player_name": "Mahmudullah Riyad",
+    "player_country": "Bangladesh",
+    "playing_role": "All_Rounder",
+    "player_rating": 8.3,
+    "player_batting_style": "Right_hand_Bat",
+    "bowling_style": "Offbreak",
+    "price": 100000
+  },
+  {
+    "player_image": "https://i.ibb.co.com/fG42BxMS/OIP.webp",
+    "player_name": "Tamim Iqbal",
+    "player_country": "Bangladesh",
+    "playing_role": "Batter",
+    "player_rating": 8.7,
+    "player_batting_style": "Left_hand_Bat",
+    "bowling_style": "Right_Arm_Offbreak",
+    "price": 130000
+  },
+  {
+    "player_image": "https://i.ibb.co.com/fG42BxMS/OIP.webp",
+    "player_name": "Mustafizur Rahman",
+    "player_country": "Bangladesh",
+    "playing_role": "Bowler",
+    "player_rating": 9.1,
+    "player_batting_style": "Left_hand_Bat",
+    "bowling_style": "Left_Arm_Fast_Medium",
+    "price": 140000
+  },
+  {
+    "player_image": "https://i.ibb.co.com/fG42BxMS/OIP.webp",
+    "player_name": "Andre Russell",
+    "player_country": "West Indies",
+    "playing_role": "All_Rounder",
+    "player_rating": 9.3,
+    "player_batting_style": "Right_hand_Bat",
+    "bowling_style": "Right_Arm_Fast",
+    "price": 160000
+  },
+  {
+    "player_image": "https://i.ibb.co.com/fG42BxMS/OIP.webp",
+    "player_name": "Dwayne Bravo",
+    "player_country": "West Indies",
+    "playing_role": "All_Rounder",
+    "player_rating": 8.8,
+    "player_batting_style": "Right_hand_Bat",
+    "bowling_style": "Right_Arm_Medium_Fast",
+    "price": 145000
+  },
+  {
+    "player_image": "https://i.ibb.co.com/fG42BxMS/OIP.webp",
+    "player_name": "Chris Gayle",
+    "player_country": "West Indies",
+    "playing_role": "Batter",
+    "player_rating": 9.5,
+    "player_batting_style": "Left_hand_Bat",
+    "bowling_style": "Right_Arm_Offbreak",
+    "price": 170000
+  },
+  {
+    "player_image": "https://i.ibb.co.com/fG42BxMS/OIP.webp",
+    "player_name": "Rashid Khan",
+    "player_country": "Afghanistan",
+    "playing_role": "Bowler",
+    "player_rating": 9.7,
+    "player_batting_style": "Right_hand_Bat",
+    "bowling_style": "Legbreak_Googly",
+    "price": 180000
+  },
+  {
+    "player_image": "https://i.ibb.co.com/KcL06QF8/download.webp",
+    "player_name": "Afif Hossain",
+    "player_country": "Bangladesh",
+    "playing_role": "All_Rounder",
+    "player_rating": 7.8,
+    "player_batting_style": "Left hand Bat",
+    "bowling_style": "Right Arm Offbreak",
+    "price": 90000
+  },
+  {
+    "player_image": "https://i.ibb.co.com/KcL06QF8/download.webp",
+    "player_name": "Taskin Ahmed",
+    "player_country": "Bangladesh",
+    "playing_role": "Bowler",
+    "player_rating": 8.4,
+    "player_batting_style": "Right_hand_Bat",
+    "bowling_style": "Right_Arm_Fast",
+    "price": 110000
+  },
+  {
+    "player_image": "https://i.ibb.co.com/KcL06QF8/download.webp",
+    "player_name": "Liton Das",
+    "player_country": "Bangladesh",
+    "playing_role": "Wicketkeeper_Batter",
+    "player_rating": 8.6,
+    "player_batting_style": "Right_hand_Bat",
+    "bowling_style": "None",
+    "price": 125000
+  }
+]
